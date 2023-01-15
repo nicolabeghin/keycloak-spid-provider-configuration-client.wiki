@@ -144,3 +144,8 @@ in your customized Keycloak theme `themes/<yourtheme>/login/login.ftl` this code
     </#if>
 </#if>
 ```
+
+also remember to include CSS in `themes/<yourtheme>/login/template.ftl`
+```ftl
+<link href="${url.resourcesPath}/css/spid-sp-access-button.min.css" rel="stylesheet" type="text/css">`
+```
