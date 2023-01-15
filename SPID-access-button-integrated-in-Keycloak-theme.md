@@ -3,8 +3,14 @@ https://github.com/italia/spid-sp-access-button/blob/master/src/production/spid-
 
 <img width="1014" alt="image" src="https://user-images.githubusercontent.com/2743637/212534848-03010681-c32e-493a-96b2-0f860dd928ba.png">
 
-# Keycloak adapting
-In your customized Keycloak theme `themes/<yourtheme>/login/login.ftl` this code will make sure that 
+# Keycloak adapting+
+After copying over the official SPID button resources to your theme
+* Images https://github.com/italia/spid-sp-access-button/tree/master/src/production/img
+* CSS https://github.com/italia/spid-sp-access-button/tree/master/src/production/css
+* Fonts https://github.com/italia/spid-sp-access-button/tree/master/src/production/fonts
+* JS https://github.com/italia/spid-sp-access-button/tree/master/src/production/js
+
+in your customized Keycloak theme `themes/<yourtheme>/login/login.ftl` this code will make sure that 
 * only enabled SPID IdPs are shown
 * if no SPID IdP is enabled, the SPID button is not shown at all
 
