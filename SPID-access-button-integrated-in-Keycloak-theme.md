@@ -3,7 +3,7 @@ https://github.com/italia/spid-sp-access-button/blob/master/src/production/spid-
 
 <img width="1014" alt="image" src="https://user-images.githubusercontent.com/2743637/212534848-03010681-c32e-493a-96b2-0f860dd928ba.png">
 
-# Keycloak adapting+
+# Keycloak adapting
 After copying over the official SPID button resources to your theme
 * Images https://github.com/italia/spid-sp-access-button/tree/master/src/production/img
 * CSS https://github.com/italia/spid-sp-access-button/tree/master/src/production/css
