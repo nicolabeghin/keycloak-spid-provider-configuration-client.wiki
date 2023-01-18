@@ -22,7 +22,7 @@ in your customized Keycloak theme `themes/<yourtheme>/login/login.ftl` this code
             <h4>${msg("identity-provider-login-label")}</h4>
             <ul class="${properties.kcFormSocialAccountListClass!} <#if social.providers?size gt 3>${properties.kcFormSocialAccountListGridClass!}</#if>">
                 <#list social.providers as p>
-                    <#if p.alias = "google">
+                    <#if p.providerId != "spid">
                         <a id="social-${p.alias}" class="${properties.kcFormSocialAccountListButtonClass!} <#if social.providers?size gt 3>${properties.kcFormSocialAccountGridItem!}</#if>"
                                 type="button" href="${p.loginUrl}">
                             <#if p.iconClasses?has_content>
@@ -98,7 +98,7 @@ in your customized Keycloak theme `themes/<yourtheme>/login/login.ftl` this code
                     var SPID_KEYCLOAK = {
                         spidproviders: {
                             <#list social.providers as p>
-                                <#if p.alias != "google">
+                                <#if p.providerId = "spid">
                                 "${p.alias}": "${p.loginUrl?no_esc}",
                                 </#if>
                             </#list>
@@ -145,7 +145,7 @@ in your customized Keycloak theme `themes/<yourtheme>/login/login.ftl` this code
 </#if>
 ```
 
-also remember to include CSS in `themes/<yourtheme>/login/template.ftl`
-```ftl
-<link href="${url.resourcesPath}/css/spid-sp-access-button.min.css" rel="stylesheet" type="text/css">`
+also remember to include CSS in `themes/<yourtheme>/login/theme.properties`
+```properties
+styles=css/login.css css/tile.css css/spid-sp-access-button.min.css
 ```
